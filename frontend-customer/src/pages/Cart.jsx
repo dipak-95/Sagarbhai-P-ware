@@ -131,7 +131,7 @@ export default function Cart() {
                       <div className="w-14 h-10 bg-slate-100 rounded-lg overflow-hidden border border-slate-200/50 flex-shrink-0">
                         {item.product.images && item.product.images.length > 0 ? (
                           <img
-                            src={`http://localhost:5000${item.product.images[0]}`}
+                            src={`https://sagarbhai-p-ware.onrender.com${item.product.images[0]}`}
                             alt=""
                             className="w-full h-full object-cover"
                           />

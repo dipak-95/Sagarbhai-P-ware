@@ -227,7 +227,7 @@ export default function Catalog() {
                   <div className="relative aspect-video w-full bg-slate-100 overflow-hidden">
                     {product.images && product.images.length > 0 ? (
                       <img
-                        src={`http://localhost:5000${product.images[0]}`}
+                        src={`https://sagarbhai-p-ware.onrender.com${product.images[0]}`}
                         alt={product.name}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                       />

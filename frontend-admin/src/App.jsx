@@ -24,7 +24,7 @@ function App() {
 
     try {
       // Inline fetch client here to avoid circular imports if any
-      const response = await fetch('http://localhost:5000/api/auth/me', {
+      const response = await fetch('https://sagarbhai-p-ware.onrender.com/api/auth/me', {
         headers: {
           'Authorization': `Bearer ${token}`
         }

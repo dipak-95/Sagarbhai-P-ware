@@ -440,7 +440,7 @@ function QuotationsTab() {
                   </td>
                   <td className="px-6 py-4 text-center">
                     <a
-                      href={`http://localhost:5000${quote.pdfPath}`}
+                      href={`https://sagarbhai-p-ware.onrender.com${quote.pdfPath}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 font-bold px-3 py-1.5 rounded-lg border border-emerald-200 transition-colors"

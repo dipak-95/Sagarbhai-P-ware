@@ -299,7 +299,7 @@ export default function Products() {
                     <div className="w-12 h-8 bg-slate-100 rounded border border-slate-200 overflow-hidden mx-auto flex items-center justify-center">
                       {prod.images && prod.images.length > 0 ? (
                         <img
-                          src={`http://localhost:5000${prod.images[0]}`}
+                          src={`https://sagarbhai-p-ware.onrender.com${prod.images[0]}`}
                           alt=""
                           className="w-full h-full object-cover"
                         />
@@ -541,7 +541,7 @@ export default function Products() {
                           isRemoved ? 'border-red-500 opacity-40' : 'border-slate-200'
                         }`}
                       >
-                        <img src={`http://localhost:5000${img}`} alt="" className="w-full h-full object-cover" />
+                        <img src={`https://sagarbhai-p-ware.onrender.com${img}`} alt="" className="w-full h-full object-cover" />
                         {isRemoved && (
                           <div className="absolute inset-0 bg-red-500/10 flex items-center justify-center font-bold text-[9px] text-red-655">
                             Deleting

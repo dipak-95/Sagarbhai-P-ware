@@ -34,7 +34,7 @@ export default function Quotations() {
   // WhatsApp share link generator
   const getWhatsAppShareUrl = (quote) => {
     const text = encodeURIComponent(
-      `Dear customer, we have generated your requested quotation (Ref: QT-${quote._id.toString().substring(18).toUpperCase()}). Grand Total: Rs. ${quote.totalAmount.toFixed(2)}. Download PDF here: http://localhost:5000${quote.pdfPath}`
+      `Dear customer, we have generated your requested quotation (Ref: QT-${quote._id.toString().substring(18).toUpperCase()}). Grand Total: Rs. ${quote.totalAmount.toFixed(2)}. Download PDF here: https://sagarbhai-p-ware.onrender.com${quote.pdfPath}`
     );
     return `https://api.whatsapp.com/send?text=${text}`;
   };
@@ -50,7 +50,7 @@ Quotation Ref: QT-${quote._id.toString().substring(18).toUpperCase()}
 Grand Total: Rs. ${quote.totalAmount.toFixed(2)}
 
 Please review the attached invoice breakdown by downloading the signed PDF quotation:
-http://localhost:5000${quote.pdfPath}
+https://sagarbhai-p-ware.onrender.com${quote.pdfPath}
 
 Best regards,
 Sales Department
@@ -147,7 +147,7 @@ Nexus B2B Solutions Private Limited`
                   {/* PDF download */}
                   <td className="px-6 py-4 text-center">
                     <a
-                      href={`http://localhost:5000${quote.pdfPath}`}
+                      href={`https://sagarbhai-p-ware.onrender.com${quote.pdfPath}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 border border-emerald-200 font-bold px-3 py-1.5 rounded-lg text-[10px] transition-colors"
@@ -208,7 +208,7 @@ Nexus B2B Solutions Private Limited`
               </a>
 
               <button
-                onClick={() => copyToClipboard(`http://localhost:5000${shareModal.quote.pdfPath}`)}
+                onClick={() => copyToClipboard(`https://sagarbhai-p-ware.onrender.com${shareModal.quote.pdfPath}`)}
                 className="w-full flex items-center bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold rounded-xl px-4 py-3 transition-colors text-left"
               >
                 Copy Quotation PDF Link

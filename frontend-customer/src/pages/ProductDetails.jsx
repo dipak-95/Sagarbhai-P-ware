@@ -97,7 +97,7 @@ export default function ProductDetails() {
           <div className="bg-white border border-slate-200 rounded-2xl overflow-hidden aspect-video flex items-center justify-center p-4">
             {activeImage ? (
               <img
-                src={`http://localhost:5000${activeImage}`}
+                src={`https://sagarbhai-p-ware.onrender.com${activeImage}`}
                 alt={product.name}
                 className="w-full h-full object-contain max-h-[300px]"
               />
@@ -117,7 +117,7 @@ export default function ProductDetails() {
                     activeImage === img ? 'border-indigo-600' : 'border-slate-200'
                   }`}
                 >
-                  <img src={`http://localhost:5000${img}`} alt="" className="w-full h-full object-cover" />
+                  <img src={`https://sagarbhai-p-ware.onrender.com${img}`} alt="" className="w-full h-full object-cover" />
                 </button>
               ))}
             </div>
@@ -167,7 +167,7 @@ export default function ProductDetails() {
                 {product.documents.map((doc, i) => (
                   <a
                     key={i}
-                    href={`http://localhost:5000${doc}`}
+                    href={`https://sagarbhai-p-ware.onrender.com${doc}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 text-xs font-semibold text-indigo-600 hover:text-indigo-800 bg-indigo-50/50 hover:bg-indigo-50 border border-indigo-100 rounded-xl px-4 py-3 transition-colors"
